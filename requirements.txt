@@ -1,0 +1,7 @@
+# Core dependencies
+ultralytics>=8.3.78
+opencv-python>=4.10.0
+
+# Optional NVIDIA optimization: flash-attn is NOT required. Install only after
+# checking compatibility with your GPU, CUDA and PyTorch versions:
+# https://github.com/Dao-AILab/flash-attention
